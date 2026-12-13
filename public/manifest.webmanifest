@@ -1,12 +1,12 @@
 {
-  "name": "Shifting-Anchor Graph",
-  "short_name": "AENEAS",
+  "name": "08 \u00b7 Anchor Shift",
+  "short_name": "Anchor Shift",
   "description": "Return connected tokens to score 28 points across eight rounds.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#151a1c",
-  "theme_color": "#151a1c",
+  "background_color": "#f6f3e9",
+  "theme_color": "#f6f3e9",
   "icons": [
     {
       "src": "./icon-192.png",
